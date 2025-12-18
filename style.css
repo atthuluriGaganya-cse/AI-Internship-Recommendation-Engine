@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;700&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eef3ff;
+    color: #222;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background: white;
+    box-shadow: 0 3px 10px #8ca7ff45;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0057d8;
+}
+
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #003aad;
+}
+
+.hero p {
+    font-size: 20px;
+    width: 60%;
+    margin: auto;
+    opacity: 0.8;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 35px;
+    background: #0057d8;
+    color: white;
+    border-radius: 35px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.cta-btn:hover {
+    background: #003aad;
+}
+
+/* SLIDER */
+.slider {
+    margin: 40px auto;
+    overflow: hidden;
+    height: 140px;
+    width: 85%;
+}
+
+.slide-track {
+    display: flex;
+    width: calc(250px * 14);
+    animation: scroll 18s linear infinite;
+}
+
+@keyframes scroll {
+    0% {transform: translateX(0);}
+    100% {transform: translateX(calc(-250px * 7));}
+}
+
+.slide img {
+    width: 250px;
+    margin: 0 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #7a9bff55;
+}
+
+/* FORM */
+.form-section {
+    width: 50%;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px #7a9bff45;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #888;
+}
+
+/* RESULTS */
+.result-section {
+    width: 70%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.output-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px #7a9bff45;
+}
+
+.card {
+    background: #eef4ff;
+    border-left: 4px solid #0057d8;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+}
+
+/* SCHOLARSHIP */
+.scholar-section {
+    width: 70%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.scholar-card {
+    background: white;
+    padding: 20px;
+    margin: 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #7a9bff35;
+}
+
+footer {
+    margin-top: 60px;
+    background: #003aad;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}

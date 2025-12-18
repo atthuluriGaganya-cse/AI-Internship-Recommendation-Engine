@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Internship Recommendation Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2 class="logo">AI Internship Engine</h2>
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#form">Match</a>
+            <a href="#scholarship">Scholarships</a>
+            <a href="#footer">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <h1>Internships That Match Your Future</h1>
+        <p>AI-powered engine to connect students with the PM Internship Scheme using academic background, skills, interests, and ML analysis.</p>
+        <a href="#form" class="cta-btn">Find Internships</a>
+    </section>
+
+    <!-- SLIDER ADS -->
+    <section class="slider">
+        <div class="slide-track">
+            <div class="slide"><img src="https://i.imgur.com/dhWPoDt.png"></div>
+            <div class="slide"><img src="https://i.imgur.com/yxXXtCu.png"></div>
+            <div class="slide"><img src="https://i.imgur.com/LLjTlbN.png"></div>
+            <div class="slide"><img src="https://i.imgur.com/CTrtVgM.png"></div>
+            <div class="slide"><img src="https://i.imgur.com/Ky7yMBC.png"></div>
+        </div>
+    </section>
+
+    <!-- FORM -->
+    <section class="form-section" id="form">
+        <h2>Get Internship Recommendations</h2>
+
+        <div class="input-group">
+            <label>Enter Your Skills (comma separated)</label>
+            <input type="text" id="skillsInput" placeholder="Python, Machine Learning, C++">
+        </div>
+
+        <div class="input-group">
+            <label>Academic Background</label>
+            <select id="academicInput">
+                <option>B.Tech CSE</option>
+                <option>B.Tech ECE</option>
+                <option>B.Sc Computer Science</option>
+                <option>BCA</option>
+                <option>MCA</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Location</label>
+            <select id="locationInput">
+                <option>Delhi</option>
+                <option>Bangalore</option>
+                <option>Mumbai</option>
+                <option>Hyderabad</option>
+                <option>Remote</option>
+            </select>
+        </div>
+
+        <button class="cta-btn btn-full" onclick="generateResults()">Recommend Internships</button>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="result-section">
+        <h2>Your Internship Matches</h2>
+        <div class="output-box" id="outputBox">
+            <p>No recommendations yet.</p>
+        </div>
+    </section>
+
+    <!-- SCHOLARSHIPS -->
+    <section class="scholar-section" id="scholarship">
+        <h2>Top Scholarships for Students</h2>
+
+        <div class="scholar-card">
+            <h3>PM National Scholarship</h3>
+            <p>₹20,000 grant to support academic projects.</p>
+        </div>
+
+        <div class="scholar-card">
+            <h3>Google Scholarship</h3>
+            <p>Fully funded support for tech students.</p>
+        </div>
+
+        <div class="scholar-card">
+            <h3>AI Research Grant</h3>
+            <p>₹50,000 funding for AI & ML student initiatives.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <p>AI Internship Recommendation System | 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
